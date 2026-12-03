@@ -1,33 +1,26 @@
-"use client"
-
-import  Background  from "@/components/Background"
-import  HeroSection  from "@/components/HeroSection"
-import Formations from "@/components/Formations"
-import  Certifications  from "@/components/Certifications"
-import  Projects from "@/components/Projects"
-import Skills from "@/components/Skills"
+import Shell from "@/components/Shell"
+import Header from "@/components/Header"
+import Hero from "@/components/Hero"
+import Projects from "@/components/Projects"
+import { About, Experience, Education } from "@/components/Journey"
+import Stack from "@/components/Stack"
 import Contact from "@/components/Contact"
-import AboutMe from "@/components/AboutMe"
-
-import Navbar from "@/components/NavBars"
 import Footer from "@/components/Footer"
-
 
 export default function Page() {
   return (
-    <>
-      <Background />
-      <Navbar />
+    <Shell>
+      <Header />
       <main className="relative z-10">
-        <HeroSection />
-        <AboutMe />
-        <Formations/>
-        <Certifications />
-        <Projects/>
-        <Skills/>
-        <Contact/>
+        <Hero />
+        <Projects />
+        <About />
+        <Experience />
+        <Education />
+        <Stack />
+        <Contact />
       </main>
       <Footer />
-    </>
+    </Shell>
   )
 }

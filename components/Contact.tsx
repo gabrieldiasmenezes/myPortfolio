@@ -1,74 +1,68 @@
 "use client"
 
-import { SectionWrapper } from "./SectionWrapper"
-import { Send, Linkedin, Github } from "lucide-react"
 import { useLang } from "@/contexts/language-context"
-import { useTheme } from "@/contexts/theme-context"
+import { ui } from "@/data/portfolio"
+import { profile } from "@/data/profile"
 import useHandleSubmit from "@/hooks/useHandleSubmit"
+import Icon from "./Icon"
+import Reveal from "./Reveal"
 
 export default function Contact() {
-  const { t } = useLang()
-  const { theme } = useTheme()
-
-  const isDark = theme === "dark"
-  const neonRgb = isDark ? "0,220,255" : "0,119,204"
-  const neon = isDark ? "#00dcff" : "#0077cc"
-  const blue = isDark ? "#1e90ff" : "#0066dd"
+  const { s } = useLang()
+  const sec = ui.sections.contact
   const { handleSubmit, loading, success } = useHandleSubmit()
-  const inputStyle = {
-    borderColor: `rgba(${neonRgb}, 0.1)`,
-  }
-
 
   return (
-    <SectionWrapper id="contato" title={t.contactTitle} subtitle={t.contactSubtitle}>
-      <div className="max-w-2xl mx-auto">
-        <form className="space-y-5" onSubmit={handleSubmit}>
+    <section id="contact" className="sec">
+      <div className="wrap">
+        <Reveal><div className="label">{s(sec.label)}</div></Reveal>
+        <Reveal delay={0.1}><h2 className="h2">{s(sec.title)}</h2></Reveal>
+
+        <div className="contact-grid">
           <div>
-            <label className="block text-sm font-medium mb-2">{t.nameLabel}</label>
-            <input name="name" required type="text" placeholder={t.namePlaceholder}
-              className="w-full px-4 py-3 rounded-lg bg-secondary/50 border"
-              style={inputStyle}
-            />
+            <Reveal delay={0.15}><p className="body-p">{s(sec.lead)}</p></Reveal>
+            <Reveal delay={0.25} fast>
+              <div className="social-row">
+                {profile.linkedin && (
+                  <a className="glass" href={profile.linkedin} target="_blank" rel="noopener noreferrer"><Icon name="linkedin" /> LinkedIn</a>
+                )}
+                {profile.github && (
+                  <a className="glass" href={profile.github} target="_blank" rel="noopener noreferrer"><Icon name="github" /> GitHub</a>
+                )}
+                {profile.email && (
+                  <a className="glass" href={`mailto:${profile.email}`}><Icon name="mail" /> {profile.email}</a>
+                )}
+              </div>
+            </Reveal>
           </div>
 
-          <div>
-            <label className="block text-sm font-medium mb-2">{t.emailLabel}</label>
-            <input name="email" required type="email" placeholder={t.emailPlaceholder}
-              className="w-full px-4 py-3 rounded-lg bg-secondary/50 border"
-              style={inputStyle}
-            />
-          </div>
-
-          <div>
-            <label className="block text-sm font-medium mb-2">{t.messageLabel}</label>
-            <textarea name="message" required rows={5} placeholder={t.messagePlaceholder}
-              className="w-full px-4 py-3 rounded-lg bg-secondary/50 border resize-none"
-              style={inputStyle}
-            />
-          </div>
-
-          <button type="submit"
-            className="w-full flex items-center justify-center gap-2 px-6 py-3 text-white rounded-lg font-medium"
-            style={{
-              backgroundColor: blue,
-              boxShadow: `0 0 20px rgba(${neonRgb}, 0.25)`,
-            }}
-          >
-            <Send className="w-4 h-4" />
-            {loading ? "Sending..." : success ? "Message sent!" : t.sendMessage}
-          </button>
-        </form>
-
-        <div className="flex items-center justify-center gap-6 mt-10">
-          <a href="https://www.linkedin.com/in/gabriel-dias-menezes12" className="p-3 rounded-lg border">
-            <Linkedin className="w-5 h-5" />
-          </a>
-          <a href="https://github.com/gabrieldiasmenezes" className="p-3 rounded-lg border">
-            <Github className="w-5 h-5" />
-          </a>
+          <Reveal delay={0.2}>
+            <div className="card">
+              <div className="card-in">
+                <form className="form" onSubmit={handleSubmit}>
+                  <div className="field">
+                    <label htmlFor="c-name">{s(sec.name)}</label>
+                    <input id="c-name" name="name" required type="text" autoComplete="name" placeholder={s(sec.namePh)} />
+                  </div>
+                  <div className="field">
+                    <label htmlFor="c-email">{s(sec.email)}</label>
+                    <input id="c-email" name="email" required type="email" autoComplete="email" placeholder={s(sec.emailPh)} />
+                  </div>
+                  <div className="field">
+                    <label htmlFor="c-msg">{s(sec.message)}</label>
+                    <textarea id="c-msg" name="message" required rows={5} placeholder={s(sec.messagePh)} />
+                  </div>
+                  <button type="submit" className="btn primary" disabled={loading}>
+                    <span>{loading ? s(sec.sending) : s(sec.send)}</span>
+                    <span className="orb"><Icon name="send" /></span>
+                  </button>
+                  {success && <p className="ok-msg" role="status">{s(sec.sent)}</p>}
+                </form>
+              </div>
+            </div>
+          </Reveal>
         </div>
       </div>
-    </SectionWrapper>
+    </section>
   )
 }

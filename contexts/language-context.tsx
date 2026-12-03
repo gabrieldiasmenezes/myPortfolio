@@ -1,30 +1,47 @@
 "use client"
 
-import translations from "@/data/content"
-import { createContext, useContext, useState, type ReactNode } from "react"
+import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from "react"
+import type { Bi } from "@/data/portfolio"
 
-type Lang = "pt" | "en"
-
-type Translations = typeof translations.pt  | typeof translations.en
+export type Lang = "pt" | "en"
 
 interface LangContextType {
   lang: Lang
-  toggleLang: () => void
-  t: Translations
+  setLang: (l: Lang) => void
+  /** Resolve um texto bilíngue no idioma atual. */
+  s: (b: Bi) => string
 }
 
 const LangContext = createContext<LangContextType | undefined>(undefined)
+const KEY = "portfolio-lang"
 
 export function LangProvider({ children }: { children: ReactNode }) {
-  const [lang, setLang] = useState<Lang>("pt")
+  const [lang, setLangState] = useState<Lang>("pt")
 
-  const toggleLang = () => setLang((prev) => (prev === "pt" ? "en" : "pt"))
+  // Idioma salvo pelo visitante (ou o do navegador, na primeira visita)
+  useEffect(() => {
+    try {
+      const saved = localStorage.getItem(KEY) as Lang | null
+      if (saved === "pt" || saved === "en") {
+        setLangState(saved)
+      } else if (!navigator.language.toLowerCase().startsWith("pt")) {
+        setLangState("en")
+      }
+    } catch {}
+  }, [])
 
-  return (
-    <LangContext.Provider value={{ lang, toggleLang, t: translations[lang] }}>
-      {children}
-    </LangContext.Provider>
-  )
+  useEffect(() => {
+    document.documentElement.lang = lang === "pt" ? "pt-BR" : "en"
+  }, [lang])
+
+  const setLang = useCallback((l: Lang) => {
+    setLangState(l)
+    try { localStorage.setItem(KEY, l) } catch {}
+  }, [])
+
+  const s = useCallback((b: Bi) => b[lang], [lang])
+
+  return <LangContext.Provider value={{ lang, setLang, s }}>{children}</LangContext.Provider>
 }
 
 export function useLang() {
