@@ -1,109 +1,114 @@
-# 🚀 Gabriel Dias — Data Portfolio
+# Gabriel Dias | Backend Development Portfolio
 
 Bem-vindo ao repositório do meu portfólio profissional.
-Este projeto foi desenvolvido para apresentar minhas habilidades, projetos e trajetória focada em **Análise de Dados**, com objetivo de conquistar minha primeira oportunidade de estágio na área.
+
+Sou formado em Análise e Desenvolvimento de Sistemas e estudante de Ciência da Computação na FIAP, com foco em **Desenvolvimento Backend**. Este portfólio reúne minha trajetória, projetos e experiências práticas na construção de aplicações e soluções para problemas reais.
+
+🌐 **Portfólio online:** [gabrieldias-six.vercel.app](https://gabrieldias-six.vercel.app)
 
 ---
 
-## 🌐 Sobre o Projeto
+## Sobre o projeto
 
-Este portfólio é uma aplicação web moderna construída com **Next.js**, com foco em performance, acessibilidade e experiência visual.
+Uma aplicação web desenvolvida para apresentar minha evolução na área de tecnologia, meus projetos e minha experiência prática.
 
-Ele apresenta:
+O portfólio foi construído com foco em desempenho, responsividade, acessibilidade e experiência de navegação.
 
-* 📊 Projetos de análise de dados
-* 🎓 Formação acadêmica
-* 🧠 Skills técnicas e comportamentais
-* 📬 Formulário funcional de contato
-* 🌙 Tema claro/escuro
-* 🌍 Suporte bilíngue (PT/EN)
-
-O design foi pensado para transmitir uma identidade **tecnológica, analítica e profissional**, alinhada ao mercado de dados.
-
----
-
-## 🛠️ Tecnologias Utilizadas
-
-### Frontend
-
-* Next.js (App Router)
-* React
-* TypeScript
-* Tailwind CSS
-* Lucide Icons
-
-### Funcionalidades
-
-* EmailJS (envio de mensagens pelo formulário)
-* Context API para idioma e tema
-* Componentização escalável
-* Responsividade completa
+**Principais funcionalidades:**
+- Apresentação profissional e trajetória acadêmica.
+- Projetos pessoais, acadêmicos e experiências práticas.
+- Seção de habilidades técnicas e profissionais.
+- Formulário de contato funcional.
+- Suporte bilíngue (Português e Inglês).
+- Alternância entre temas claro e escuro.
 
 ---
 
-## 📊 Projetos Destacados
+## Tecnologias utilizadas
 
-### 📈 DashVendas — Relatório Financeiro Automatizado
+**Frontend**
+- Next.js
+- React
+- TypeScript
+- CSS
+- Lucide Icons
 
-Aplicação em Python que analisa vendas a partir de CSV e gera relatórios financeiros completos com KPIs e gráficos profissionais em PDF.
-
-### 🤖 SmartFinance — IA para Dashboards Financeiros
-
-Aplicativo mobile que transforma planilhas corporativas em dashboards interativos com IA generativa integrada.
-
-### 🎮 Pokémon Box — Gerenciador de Capturas
-
-Projeto em Python para organização de capturas e acompanhamento da Pokédex.
-
-### 🍽️ Sovrano API — Sistema de Reservas
-
-API em Spring Boot para gerenciamento de reservas, visualização diária e controle operacional de restaurante.
+**Integrações e funcionalidades**
+- EmailJS para envio de mensagens.
+- Context API para gerenciamento de idioma e tema.
+- Componentização e organização de interfaces.
+- Design responsivo.
 
 ---
 
-## 🧠 Habilidades
+## Projetos em destaque
 
-### Hard Skills
+### MiseFlow — Gestão de Reservas
+Plataforma em desenvolvimento para gerenciamento de reservas e controle operacional de restaurantes, com foco em regras de negócio, confiabilidade e evolução arquitetural.
 
-* Python
-* SQL
-* Power BI
-* Excel
-* Pandas / NumPy
-* Visualização de Dados
-* Git / GitHub
+### Sovrano API — Sistema de Reservas
+API desenvolvida com Java e Spring Boot para gerenciamento de reservas, cancelamentos e fila de espera, aplicando regras de negócio e organização de responsabilidades no Backend.
 
-### Soft Skills
+### SmartFinance — Inteligência Financeira
+Aplicação que utiliza IA generativa para transformar planilhas financeiras em dashboards interativos, indicadores e consultas sobre dados.
 
-* Pensamento analítico
-* Resolução de problemas
-* Comunicação clara
-* Trabalho em equipe
-* Aprendizado contínuo
-* Atenção aos detalhes
+### LedgerView — Pipeline de Dados
+Projeto em Python com SQLite e Pandas para processamento de transações, organização de dados e geração de indicadores e visualizações.
+
+### DashVendas — Relatórios Financeiros
+Aplicação em Python que processa arquivos CSV e gera relatórios financeiros automatizados, com KPIs e gráficos em PDF.
 
 ---
 
-## 📬 Contato
+## Conhecimentos
 
-O portfólio possui formulário funcional integrado ao EmailJS.
+**Desenvolvimento**
+- Java
+- Spring Boot
+- Python
+- APIs REST
+- SQL
+- Modelagem de dados
 
-Você também pode me encontrar em:
+**Ferramentas e tecnologias**
+- Git e GitHub
+- Docker
+- PostgreSQL
+- SQLite
+- TypeScript
+- React e Next.js
 
-* 💼 LinkedIn:
-  https://www.linkedin.com/in/gabriel-dias-menezes12
-
-* 💻 GitHub:
-  https://github.com/gabrieldiasmenezes
+**Competências**
+- Resolução de problemas
+- Pensamento analítico
+- Raciocínio lógico
+- Aprendizado contínuo
+- Colaboração e comunicação
 
 ---
 
-## ⚙️ Como Rodar o Projeto
+## Contato
+
+Estou aberto a oportunidades de estágio em **Desenvolvimento Backend**, conexões profissionais e conversas sobre tecnologia e desenvolvimento de software.
+
+- **LinkedIn:** [Gabriel Dias Menezes](https://www.linkedin.com/in/gabriel-dias-menezes12)
+- **GitHub:** [gabrieldiasmenezes](https://github.com/gabrieldiasmenezes)
+- **Portfólio:** [gabrieldias-six.vercel.app](https://gabrieldias-six.vercel.app)
+
+---
+
+## Como executar localmente
 
 Clone o repositório:
 
 ```bash
-git clone https://github.com/seuusuario/seurepo.git
+git clone https://github.com/gabrieldiasmenezes/SEU-REPOSITORIO.git
+```
+
+Acesse a pasta do projeto:
+
+```bash
+cd SEU-REPOSITORIO
 ```
 
 Instale as dependências:
@@ -112,40 +117,37 @@ Instale as dependências:
 npm install
 ```
 
-Crie um arquivo `.env.local` com:
+Configure as variáveis de ambiente em um arquivo `.env.local`:
 
-```
+```env
 NEXT_PUBLIC_EMAILJS_SERVICE_ID=your_service_id
 NEXT_PUBLIC_EMAILJS_TEMPLATE_ID=your_template_id
 NEXT_PUBLIC_EMAILJS_PUBLIC_KEY=your_public_key
 ```
 
-Execute o projeto:
+Inicie o ambiente de desenvolvimento:
 
 ```bash
 npm run dev
 ```
 
----
+A aplicação estará disponível em:
 
-## 🎯 Objetivo Profissional
-
-Sou formado em Análise e Desenvolvimento de Sistemas pela FIAP e atualmente curso Ciência da Computação.
-Busco minha primeira oportunidade de estágio em **Análise de Dados**, onde possa transformar dados em insights que gerem impacto real nos negócios.
-
----
-
-## 📌 Status do Projeto
-
-✅ Em produção
-✅ Responsivo
-✅ Formulário funcional
-🔄 Em constante evolução com novos projetos
+```text
+http://localhost:3000
+```
 
 ---
 
-## ⭐ Se este projeto te ajudou
+## Status
 
-Considere deixar uma ⭐ no repositório!
+- [x] Aplicação publicada.
+- [x] Interface responsiva.
+- [x] Suporte bilíngue.
+- [x] Formulário de contato integrado.
+- [x] Alternância de tema.
+- [ ] Evolução contínua da interface e do conteúdo.
 
-Isso ajuda meu trabalho a alcançar mais pessoas e mostra apoio à minha jornada na área de dados.
+---
+
+**Em evolução constante. Construindo soluções reais.**
